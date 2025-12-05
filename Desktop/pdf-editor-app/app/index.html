@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PDF Editor - Edit PDFs Online</title>
+    <meta name="description" content="Professional PDF editor to erase and edit your PDF documents online" />
+    <meta name="author" content="PDF Editor" />
+<!-- 
+    <meta property="og:title" content="PDF Editor - Edit PDFs Online" />
+    <meta property="og:description" content="Professional PDF editor to erase and edit your PDF documents online" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@Lovable" />
+    <meta name="twitter:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+     -->
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Configure Tailwind custom colors based on Upload.tsx usage */
+        :root {
+            /* Example Primary color from the previous response for consistency (221 83% 53% is a blue/purple) */
+            --primary: 221 83% 53%; 
+            --primary-foreground: 0 0% 100%;
+        }
+        /* Define custom classes used in Upload.tsx and Editor.tsx */
+        .bg-gradient-primary {
+            background: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(var(--primary) / 0.8) 100%);
+        }
+        .bg-gradient-subtle {
+            background-color: #f9fafb; /* Light gray background */
+        }
+        .shadow-medium {
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+        }
+        .shadow-soft {
+            box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+        }
+    </style>
+    
+    <!-- !!! CRITICAL: PDF.js Library Scripts !!! -->
+    <!-- These scripts are required globally for Editor.tsx to find pdfjsLib -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.4.120/pdf.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.4.120/pdf.worker.min.js"></script>
+
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
